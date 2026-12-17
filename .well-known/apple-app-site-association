@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["LSGTXYW348.com.mahjwise.app"],
+        "components": [{ "/": "/daily/*", "comment": "Shared daily puzzles" }]
+      }
+    ]
+  }
+}
